@@ -1,0 +1,24 @@
+[package]
+name = "axum-caching-in-10-minutes"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+# Hitbox caching
+hitbox = "0.2"
+hitbox-tower = "0.2"
+hitbox-http = "0.2"
+hitbox-moka = "0.2"
+
+# Web
+axum = "0.8"
+http = "1"
+tokio = { version = "1", features = ["full"] }
+
+# Serialization
+serde = { version = "1", features = ["derive"] }
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }

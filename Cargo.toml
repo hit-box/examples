@@ -1,0 +1,6 @@
+[workspace]
+resolver = "2"
+
+members = [
+    "axum-caching-in-10-minutes",
+]
